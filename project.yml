@@ -1,0 +1,35 @@
+name: TwoYak
+options:
+  bundleIdPrefix: info.ryotarai.twoyak
+  deploymentTarget:
+    macOS: "14.2"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+targets:
+  TwoYak:
+    type: application
+    platform: macOS
+    sources:
+      - TwoYak
+    info:
+      path: TwoYak/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: TwoYak
+        LSApplicationCategoryType: public.app-category.productivity
+        NSAudioCaptureUsageDescription: TwoYak captures application audio to translate it and replay the original at your selected volume.
+        NSMicrophoneUsageDescription: TwoYak can translate microphone audio when microphone capture is enabled.
+    entitlements:
+      path: TwoYak/Resources/TwoYak.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: info.ryotarai.twoyak.app
+        PRODUCT_NAME: TwoYak
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  TwoYak:
+    build:
+      targets:
+        TwoYak: all
+    run:
+      config: Debug

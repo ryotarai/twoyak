@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06E27E911EA6FBCDED253E37 /* TwoYakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 304D671E17FE9CBFE5DBDE52 /* TwoYakApp.swift */; };
+		11D9BE929DBE196ED95FF068 /* GeminiTranslationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5B2EDA6D2FBB6CE87AF8E1 /* GeminiTranslationSession.swift */; };
+		130E55CEEDAAA4D077773654 /* AudioSendPump.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB149E9CA409640E82E6C063 /* AudioSendPump.swift */; };
+		327318D172D3716D2D6DA3D4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3F1962A2E14495AA1BA673 /* ContentView.swift */; };
+		338BF9EEAF1FB6BC80887866 /* TranslationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61EA258C139E963D86996B54 /* TranslationProvider.swift */; };
+		3C26F7A0CDEB86513DEC9C9B /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CF070C71DC65159E323F4AD /* AudioPlayer.swift */; };
+		4517FCC6BD705D1669CA83B6 /* OpenAITranslationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3861F3F56C49733C0185DB7 /* OpenAITranslationSession.swift */; };
+		A4A34D833F4ADEA78A766506 /* CapturableApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 108441224746FABBA6EBE0CB /* CapturableApplication.swift */; };
+		A5838F14F681E82F872BA572 /* OriginalAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FBBF87BA27AA8187C593D4 /* OriginalAudioPlayer.swift */; };
+		C039EF79B9F0445FCEC2A308 /* SystemAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2B8CA053C4C0A11F4FC7135 /* SystemAudioCapture.swift */; };
+		C3B8000AECB195DC21A67581 /* TranslationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F5B630A69EE18076C7D3C9F /* TranslationViewModel.swift */; };
+		E016185DC6F13430BA33ADBE /* PCMConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E975D178E8DC34CC7452201 /* PCMConverter.swift */; };
+		EB5DF3A79EBAB3E42FE3DABF /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8119BB7962F014550E4A2497 /* KeychainStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		108441224746FABBA6EBE0CB /* CapturableApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturableApplication.swift; sourceTree = "<group>"; };
+		20B83627B87BD091DB087BE3 /* TwoYak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwoYak.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2F5B630A69EE18076C7D3C9F /* TranslationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationViewModel.swift; sourceTree = "<group>"; };
+		304D671E17FE9CBFE5DBDE52 /* TwoYakApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwoYakApp.swift; sourceTree = "<group>"; };
+		3CF070C71DC65159E323F4AD /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		3D78C8C8A9A008D3047B4D13 /* TwoYak.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TwoYak.entitlements; sourceTree = "<group>"; };
+		61EA258C139E963D86996B54 /* TranslationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationProvider.swift; sourceTree = "<group>"; };
+		6D5B2EDA6D2FBB6CE87AF8E1 /* GeminiTranslationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiTranslationSession.swift; sourceTree = "<group>"; };
+		8119BB7962F014550E4A2497 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		8C3F1962A2E14495AA1BA673 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8E975D178E8DC34CC7452201 /* PCMConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCMConverter.swift; sourceTree = "<group>"; };
+		A3861F3F56C49733C0185DB7 /* OpenAITranslationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAITranslationSession.swift; sourceTree = "<group>"; };
+		A4FBBF87BA27AA8187C593D4 /* OriginalAudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalAudioPlayer.swift; sourceTree = "<group>"; };
+		BB149E9CA409640E82E6C063 /* AudioSendPump.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSendPump.swift; sourceTree = "<group>"; };
+		D50E7ACFA44A8FB6A09C97F8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F2B8CA053C4C0A11F4FC7135 /* SystemAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioCapture.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		206C69FAB0D208E0F925A2C3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8C3F1962A2E14495AA1BA673 /* ContentView.swift */,
+				2F5B630A69EE18076C7D3C9F /* TranslationViewModel.swift */,
+				304D671E17FE9CBFE5DBDE52 /* TwoYakApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2CA36368A71F159C9E6E801B /* Translation */ = {
+			isa = PBXGroup;
+			children = (
+				BB149E9CA409640E82E6C063 /* AudioSendPump.swift */,
+				6D5B2EDA6D2FBB6CE87AF8E1 /* GeminiTranslationSession.swift */,
+				A3861F3F56C49733C0185DB7 /* OpenAITranslationSession.swift */,
+				61EA258C139E963D86996B54 /* TranslationProvider.swift */,
+			);
+			path = Translation;
+			sourceTree = "<group>";
+		};
+		3604616F9388825B0E8AF852 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				8119BB7962F014550E4A2497 /* KeychainStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		37935867ABF02375D8F16773 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				3CF070C71DC65159E323F4AD /* AudioPlayer.swift */,
+				108441224746FABBA6EBE0CB /* CapturableApplication.swift */,
+				A4FBBF87BA27AA8187C593D4 /* OriginalAudioPlayer.swift */,
+				8E975D178E8DC34CC7452201 /* PCMConverter.swift */,
+				F2B8CA053C4C0A11F4FC7135 /* SystemAudioCapture.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		651D10E5D28B85F28433F4D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20B83627B87BD091DB087BE3 /* TwoYak.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7998A2E4BCEB6851BE69C579 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D50E7ACFA44A8FB6A09C97F8 /* Info.plist */,
+				3D78C8C8A9A008D3047B4D13 /* TwoYak.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		845A3ED96ED7555A49C88850 /* TwoYak */ = {
+			isa = PBXGroup;
+			children = (
+				206C69FAB0D208E0F925A2C3 /* App */,
+				37935867ABF02375D8F16773 /* Audio */,
+				7998A2E4BCEB6851BE69C579 /* Resources */,
+				3604616F9388825B0E8AF852 /* Security */,
+				2CA36368A71F159C9E6E801B /* Translation */,
+			);
+			path = TwoYak;
+			sourceTree = "<group>";
+		};
+		CE60AFCF19A7DC8B06274D5D = {
+			isa = PBXGroup;
+			children = (
+				845A3ED96ED7555A49C88850 /* TwoYak */,
+				651D10E5D28B85F28433F4D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DE5AB97AFD6FD0E9611049F7 /* TwoYak */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0C2D26BABF61261127DAFBF /* Build configuration list for PBXNativeTarget "TwoYak" */;
+			buildPhases = (
+				B05DC05006EADDDCAB4DAE44 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TwoYak;
+			packageProductDependencies = (
+			);
+			productName = TwoYak;
+			productReference = 20B83627B87BD091DB087BE3 /* TwoYak.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000F0D0C9DF4DE93C5A05C3B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					DE5AB97AFD6FD0E9611049F7 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7DE57BC75A93B93449B154BA /* Build configuration list for PBXProject "TwoYak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE60AFCF19A7DC8B06274D5D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 651D10E5D28B85F28433F4D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE5AB97AFD6FD0E9611049F7 /* TwoYak */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B05DC05006EADDDCAB4DAE44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C26F7A0CDEB86513DEC9C9B /* AudioPlayer.swift in Sources */,
+				130E55CEEDAAA4D077773654 /* AudioSendPump.swift in Sources */,
+				A4A34D833F4ADEA78A766506 /* CapturableApplication.swift in Sources */,
+				327318D172D3716D2D6DA3D4 /* ContentView.swift in Sources */,
+				11D9BE929DBE196ED95FF068 /* GeminiTranslationSession.swift in Sources */,
+				EB5DF3A79EBAB3E42FE3DABF /* KeychainStore.swift in Sources */,
+				4517FCC6BD705D1669CA83B6 /* OpenAITranslationSession.swift in Sources */,
+				A5838F14F681E82F872BA572 /* OriginalAudioPlayer.swift in Sources */,
+				E016185DC6F13430BA33ADBE /* PCMConverter.swift in Sources */,
+				C039EF79B9F0445FCEC2A308 /* SystemAudioCapture.swift in Sources */,
+				338BF9EEAF1FB6BC80887866 /* TranslationProvider.swift in Sources */,
+				C3B8000AECB195DC21A67581 /* TranslationViewModel.swift in Sources */,
+				06E27E911EA6FBCDED253E37 /* TwoYakApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		25CE9A2DDCCA03E8396C0F1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		3EA526123DF6A34F21025D0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TwoYak/Resources/TwoYak.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = TwoYak/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = info.ryotarai.twoyak.app;
+				PRODUCT_NAME = TwoYak;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		50D7F0859E43216AFED049FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		D5C49C24557924B26F27EF7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TwoYak/Resources/TwoYak.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = TwoYak/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = info.ryotarai.twoyak.app;
+				PRODUCT_NAME = TwoYak;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7DE57BC75A93B93449B154BA /* Build configuration list for PBXProject "TwoYak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25CE9A2DDCCA03E8396C0F1C /* Debug */,
+				50D7F0859E43216AFED049FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0C2D26BABF61261127DAFBF /* Build configuration list for PBXNativeTarget "TwoYak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EA526123DF6A34F21025D0D /* Debug */,
+				D5C49C24557924B26F27EF7F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000F0D0C9DF4DE93C5A05C3B /* Project object */;
+}
