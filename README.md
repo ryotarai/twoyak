@@ -2,6 +2,8 @@
 
 TwoYak is a native macOS MVP that captures system audio and streams it to a dedicated live speech-translation API. It supports OpenAI GPT Realtime Translate and Google Gemini Live Translate, and plays the translated Japanese PCM audio locally.
 
+![TwoYak translating system audio from English to Japanese](docs/assets/twoyak-live-interpretation.png)
+
 ## Requirements
 
 - macOS 14.2 or later
